@@ -5,7 +5,7 @@
 ## 目录
 
 1. 开发工具
-    1. Idea
+    1. [Idea](wiki/Idea 操作)
     2. Git
     3. Maven
 2. Java常用
