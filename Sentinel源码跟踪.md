@@ -17,7 +17,7 @@ Sentinel 的主要特性：
 下面我们从源码入手，逐步深入剖析sentinel。
 
 ## 项目框架
-![image](http://note.youdao.com/yws/res/2492/0CC57CA2475E48FC8EDFE4410F52A2C9)
+![image](sentinel_project.png)
 
 - **sentinel-adapter** 适配器模块，主要实现对一些常用框架的适配
 - **sentinel-benchmark** 基准测试模块，对核心代码的精准性提供基准测试
