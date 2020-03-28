@@ -12,7 +12,7 @@
     1. concurrent
 3. 框架
     1. Alibaba
-        1. [wiki/Sentinel源码跟踪](wiki/Sentinel源码跟踪)
+        1. [Sentinel源码跟踪](wiki/Sentinel源码跟踪)
         2. Diamond
         3. Dubbo
     2. Spring
