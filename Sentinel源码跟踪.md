@@ -12,12 +12,12 @@ Sentinel 具有以下特征:
 - **完善的 SPI 扩展点**：Sentinel 提供简单易用、完善的 SPI 扩展接口。您可以通过实现扩展接口来快速地定制逻辑。例如定制规则管理、适配动态数据源等。
 Sentinel 的主要特性：
 
-![框架图](https://github.com/jingfp/document/blob/master/sentinel.png)
+![框架图](https://github.com/jingfp/document/blob/master/sentinel/sentinel.png)
 
 下面我们从源码入手，逐步深入剖析sentinel。
 
 ## 项目框架
-![image](https://github.com/jingfp/document/blob/master/sentinel_project.png)
+![image](https://github.com/jingfp/document/blob/master/sentinel/sentinel_project.png)
 
 - **sentinel-adapter** 适配器模块，主要实现对一些常用框架的适配
 - **sentinel-benchmark** 基准测试模块，对核心代码的精准性提供基准测试
