@@ -336,7 +336,7 @@ private void setUpEntryFor(Context context) {
     }
 ```
 具体的结构如下：
-![image](http://note.youdao.com/yws/res/2862/4EF5304928854882B5B2E230D3D151FA)
+![image](https://github.com/jingfp/document/blob/master/sentinel/1.png)
 
 > 以上基本上就把所有的流量控制的准备工作已经走完，接下来我们就需要真正的进入限流核心部分。
 
@@ -344,7 +344,7 @@ private void setUpEntryFor(Context context) {
 
 上面已经介绍过了```SlotChain```调用链的构造流程，整个chain的结构如下：
 
-![image](http://note.youdao.com/yws/res/2892/B0751B6DB720439BBC8E3A48909D70CF)
+![image](https://github.com/jingfp/document/blob/master/sentinel/2.png)
 
 调用下一个Slot的操作
 ```
@@ -498,7 +498,7 @@ try {
         }
 ```
 输出的目标文件在sentinel-block-log中：
-![image](http://note.youdao.com/yws/res/3024/CA97B01F82D94B8DA5C84C149FDA7EEA)
+![image](https://github.com/jingfp/document/blob/master/sentinel/3.png)
 日志含义：
 
 index|例子|说明
